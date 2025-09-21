@@ -1,0 +1,105 @@
+{
+  "tickets": [
+    {
+      "id": "8c1ca527-65e6-4e45-bf6b-e576fa353a3b",
+      "title": "Problema con login",
+      "description": "El usuario no puede iniciar sesión",
+      "status": "en_progreso",
+      "priority": "high",
+      "assignedUser": "Cosette"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "3dc9fa4f-95b7-4e89-b9df-65bf492e3c6e",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "bc2a8c5d-3e2f-4f75-a2b1-1b8cfd7d60b5",
+      "type": "email",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 fue asignado a Tu nombre",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "d8eec105-5cc5-4a83-966b-f858c7ccf9c6",
+      "type": "email",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 fue asignado a cosette",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "4aa9dbab-2ce7-4aa3-9f09-3d82dd8ef378",
+      "type": "email",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "c64ba9b6-e154-4d98-8cbe-9fadabaf4c61",
+      "type": "email",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "4209471b-7d5c-42b4-be4c-ec865efd12fa",
+      "type": "email",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "4a6ebf08-cd0a-4df9-9268-00e80f479c3d",
+      "type": "email",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "d8fee42e-3317-4869-9760-ce2716d81e07",
+      "type": "email",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "5545d9d9-dc9e-42a1-a6fb-8fc0c7d87962",
+      "type": "email",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "818a3953-b8f9-4732-89b4-713bae7f4427",
+      "type": "push",
+      "message": "El ticket 012d768b-cecd-4aba-94c9-9742d30d3d89 cambió a asignado",
+      "status": "pending",
+      "ticketId": "012d768b-cecd-4aba-94c9-9742d30d3d89"
+    },
+    {
+      "id": "07958289-8511-4b57-832b-fdf8325b8120",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema con login",
+      "status": "pending",
+      "ticketId": "8c1ca527-65e6-4e45-bf6b-e576fa353a3b"
+    },
+    {
+      "id": "b274fa74-eb4b-4fdc-8732-6be0737790eb",
+      "type": "email",
+      "message": "El ticket 8c1ca527-65e6-4e45-bf6b-e576fa353a3b fue asignado a Cosette",
+      "status": "pending",
+      "ticketId": "8c1ca527-65e6-4e45-bf6b-e576fa353a3b"
+    },
+    {
+      "id": "031dc8b2-9145-4cbb-85ee-bb6393063dbe",
+      "type": "push",
+      "message": "El ticket 8c1ca527-65e6-4e45-bf6b-e576fa353a3b cambió a en_progreso",
+      "status": "pending",
+      "ticketId": "8c1ca527-65e6-4e45-bf6b-e576fa353a3b"
+    }
+  ]
+}
